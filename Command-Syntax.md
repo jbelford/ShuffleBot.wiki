@@ -2,9 +2,11 @@ The following explains the syntax used for command arguments:
 
 \<\> => Argument
 * Indicates an argument.
+* Example: <argument>
 
 {} => Optional
 * All arguments enclosed are optional
+* Example: {<argument>}
 
 |  => Or
 * Used to indicate choice between arguments
