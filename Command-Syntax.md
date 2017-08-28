@@ -6,14 +6,9 @@ The following explains the syntax used for command arguments:
 {} => Optional
 * All arguments enclosed are optional
 
-() => Group
-* Used to indicate scope.
-* Example: (<argument1> | <argument2>) <argument3>
-* Either <argument1> or <argument2> followed by <argument3>
-
 |  => Or
 * Used to indicate choice between arguments
-* Example: <argument1> | <argument2>
+* Example: \<argument1\> | \<argument2\>
 
 &| => And/Or
 * Used to indicate that you can include both arguments or only one
@@ -24,5 +19,10 @@ The following explains the syntax used for command arguments:
 * Used to indicate arguments that can be repeated
 * Example: <argument1>+
 * Actually means: <argument1> | <argument1> <argument1> | <argument1> <argument1> <argument1> | ...
+
+() => Group
+* Used to indicate scope.
+* Example: (<argument1> | <argument2>) <argument3>
+* Either <argument1> or <argument2> followed by <argument3>
 
 
